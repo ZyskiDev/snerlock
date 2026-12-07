@@ -30,7 +30,7 @@ public final class CoreProtectVisualizer {
 			"^(?:.+? ago )?- (\\.?[A-Za-z0-9_]{1,16}) (broke|placed) ([a-z0-9_:]+)\\.$"
 	);
 	private static final Pattern COORDINATE_LINE_PATTERN = Pattern.compile(
-			"^\\^ \\(x(-?\\d+)/y(-?\\d+)/z(-?\\d+)/([^)]*)\\)$"
+			"^\\^ \\(x(-?\\d+)/y(-?\\d+)/z(-?\\d+)/([^)]*)\\)(?:\\s+\\(a:block\\))?$"
 	);
 
 	private static final int MAX_STORED_ACTIONS = 2048;

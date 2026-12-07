@@ -3,7 +3,8 @@
 	"package": "social.imnotvery.snerlock.client.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"client": [
-		"GizmoMixin"
+		"GizmoMixin",
+		"CoreProtectCommandMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
